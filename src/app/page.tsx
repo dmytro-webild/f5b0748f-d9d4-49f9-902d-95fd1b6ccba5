@@ -50,7 +50,7 @@ export default function LandingPage() {
             { text: "Learn More", href: "#features" }
           ]}
           buttonAnimation="slide-up"
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-stunning-premium-sneaker-displayed-in--1773642205430-c7ac20f4.png?_wi=1"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-stunning-premium-sneaker-displayed-in--1773642205430-c7ac20f4.png"
           imageAlt="Yernvoxy Premium Sneaker 3D Display"
           showBlur={true}
           showDimOverlay={false}
@@ -72,13 +72,13 @@ export default function LandingPage() {
           animationType="scale-rotate"
           products={[
             {
-              id: "elite-black",              name: "Elite Black Series",              price: "$189",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-sleek-athletic-sneaker-in-midnight-bla-1773642203609-5eb7dc44.png?_wi=1",              imageAlt: "Elite Black Series Sneaker"
+              id: "elite-black",              name: "Elite Black Series",              price: "$189",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-sleek-athletic-sneaker-in-midnight-bla-1773642203609-5eb7dc44.png",              imageAlt: "Elite Black Series Sneaker"
             },
             {
-              id: "velocity-cream",              name: "Velocity Cream Edition",              price: "$199",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-contemporary-running-sneaker-featuring-1773642204018-7fb79916.png?_wi=1",              imageAlt: "Velocity Cream Edition Sneaker"
+              id: "velocity-cream",              name: "Velocity Cream Edition",              price: "$199",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-contemporary-running-sneaker-featuring-1773642204018-7fb79916.png",              imageAlt: "Velocity Cream Edition Sneaker"
             },
             {
-              id: "apex-gold",              name: "Apex Gold Metallic",              price: "$249",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/an-avant-garde-statement-sneaker-in-char-1773642204213-6529e07a.png?_wi=1",              imageAlt: "Apex Gold Metallic Sneaker"
+              id: "apex-gold",              name: "Apex Gold Metallic",              price: "$249",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/an-avant-garde-statement-sneaker-in-char-1773642204213-6529e07a.png",              imageAlt: "Apex Gold Metallic Sneaker"
             }
           ]}
         />
@@ -104,12 +104,12 @@ export default function LandingPage() {
             {
               id: 2,
               title: "Precision Design Process",              description: "Each sneaker is meticulously crafted using premium materials and cutting-edge manufacturing techniques for uncompromising quality.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/design-studio-workspace-showing-sketches-1773642204823-aacb2c86.png" },
-              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-sleek-athletic-sneaker-in-midnight-bla-1773642203609-5eb7dc44.png?_wi=2" }
+              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-sleek-athletic-sneaker-in-midnight-bla-1773642203609-5eb7dc44.png" }
             },
             {
               id: 3,
-              title: "Sustainable Luxury",              description: "Committed to environmental responsibility without sacrificing style or performance. Eco-conscious materials meet premium craftsmanship.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-contemporary-running-sneaker-featuring-1773642204018-7fb79916.png?_wi=2" },
-              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/an-avant-garde-statement-sneaker-in-char-1773642204213-6529e07a.png?_wi=2" }
+              title: "Sustainable Luxury",              description: "Committed to environmental responsibility without sacrificing style or performance. Eco-conscious materials meet premium craftsmanship.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-contemporary-running-sneaker-featuring-1773642204018-7fb79916.png" },
+              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/an-avant-garde-statement-sneaker-in-char-1773642204213-6529e07a.png" }
             }
           ]}
         />
@@ -173,14 +173,14 @@ export default function LandingPage() {
             { text: "Subscribe", href: "#" }
           ]}
           buttonAnimation="slide-up"
-          background={{ variant: "aurora" }}
+          background={{ variant: "sparkles-gradient" }}
           useInvertedBackground={false}
         />
       </div>
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-stunning-premium-sneaker-displayed-in--1773642205430-c7ac20f4.png?_wi=2"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B12DdE919H8Z4Guizb31aEj9Jx/a-stunning-premium-sneaker-displayed-in--1773642205430-c7ac20f4.png"
           imageAlt="Yernvoxy Sneaker"
           logoText="Yernvoxy"
           copyrightText="© 2025 Yernvoxy. All rights reserved."
